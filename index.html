@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Floating Labels</title>
+  <style>
+    body { background: #f0f2f5; height: 100vh; margin: 0; display: flex; justify-content: center; align-items: center; }
+    form { width: 300px; background: white; padding: 30px; border-radius: 16px; box-shadow: 0 8px 25px rgba(0,0,0,0.1); }
+    .field { position: relative; margin: 20px 0; }
+    input { width: 100%; padding: 10px 0; border: none; border-bottom: 2px solid #ddd; outline: none; }
+    label { position: absolute; top: 10px; left: 0; color: #999; transition: 0.3s; pointer-events: none; }
+    input:focus ~ label, input:valid ~ label { top: -15px; font-size: 0.8em; color: #3498db; }
+  </style>
+</head>
+<body>
+  <form>
+    <div class="field">
+      <input type="text" required>
+      <label>Name</label>
+    </div>
+    <div class="field">
+      <input type="email" required>
+      <label>Email</label>
+    </div>
+  </form>
+</body>
+</html>
